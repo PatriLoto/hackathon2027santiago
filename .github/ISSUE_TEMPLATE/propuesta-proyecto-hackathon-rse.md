@@ -44,3 +44,13 @@ Si alguna pregunta no aplica, escribí "_Sin respuesta_".
 - Documentación:
 - Datos:
 - Otros:
+
+<!--
+
+#### ETIQUETAS (LABELS) SUGERIDAS
+
+Una vez completados los campos anteriores, agregá al issue las etiquetas
+que correspondan desde el panel "Labels" (columna derecha). Podés elegir
+más de una etiqueta por categoría.
+
+<!--
