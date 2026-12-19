@@ -1,6 +1,6 @@
 ---
 name: Propuesta de proyecto
-about: Registrá un proyecto para el Hackathon RSE en español 
+about: Registrá un proyecto para el Hackathon RSE 2027
 title: "[Nombre del proyecto] "
 labels: ["propuesta-proyecto"]
 assignees: []
