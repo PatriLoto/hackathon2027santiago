@@ -1,7 +1,7 @@
 ---
 name: Propuesta de proyecto
 about: Registrá un proyecto para el Hackathon RSE en español 
-title: "[Proyecto] "
+title: "[Nombre del proyecto] "
 labels: ["propuesta-proyecto"]
 assignees: []
 ---
@@ -12,9 +12,6 @@ Completá cada sección reemplazando las indicaciones.
 Si alguna pregunta no aplica, escribí "_Sin respuesta_".
 -->
 
-### Nombre del proyecto
-
-<!-- Un título breve y descriptivo. -->
 
 ### ¿En qué jornada y modalidad participará el proyecto?
 
